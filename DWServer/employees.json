@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Ana Popescu",
+    "position": "Manager",
+    "salary": 12000
+  },
+  {
+    "id": 2,
+    "name": "Ion Ionescu",
+    "position": "Developer",
+    "salary": 9500
+  },
+  {
+    "id": 3,
+    "name": "Maria Georgescu",
+    "position": "Tester",
+    "salary": 8000
+  },
+  {
+    "id": 4,
+    "name": "Alex Radu",
+    "position": "HR Specialist",
+    "salary": 7000
+  },
+  {
+    "id": 5,
+    "name": "Cristi Mihai",
+    "position": "DevOps Engineer",
+    "salary": 11000
+  }
+]
